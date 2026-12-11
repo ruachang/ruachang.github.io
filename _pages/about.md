@@ -41,6 +41,26 @@ My research interests lie in **computer vision** and **generative models**. My e
   <div class='paper-box-image'>
     <div>
       <!-- <div class="badge">Preprint</div> -->
+      <img src='images/hcdlm_teaser.jpg' alt="sym" width="70%" >
+    </div>
+  </div>
+  <div class='paper-box-text' markdown="1">
+
+ **Hierarchical Continuous Diffusion Language Models**
+
+ H. Ren, Z. Li, **C. Liu**, H. Liu, A. Schwing
+
+ **Preprint, 2026**
+
+ [**Project**](https://hc-dlm.github.io/) \| [**Paper**](https://arxiv.org/abs/2610.02193) \| [**Code**](https://github.com/rhfeiyang/HC-DLM)
+
+ </div>
+</div>
+
+<div class='paper-box' >
+  <div class='paper-box-image'>
+    <div>
+      <!-- <div class="badge">Preprint</div> -->
       <img src='images/readit_teaser.gif' alt="sym" width="70%" >
     </div>
   </div>
@@ -48,7 +68,7 @@ My research interests lie in **computer vision** and **generative models**. My e
 
  **ReaDiT Guidance: Control for Image and Video Generation using Diffusion Transformer Features**
 
- J. Mahajan\*, **C. Liu**\*, R. Makharov, V. Shah, A. Schwing, S. Lazebnik
+ J. Mahajan\*, **C. Liu**\*, R. Makharov, V. Shah, A. Schwing, S. Lazebnik (\* equal contribution)
 
  **Preprint, 2026**
 
@@ -123,7 +143,7 @@ My research interests lie in **computer vision** and **generative models**. My e
 # 📖 Educations
 - *2025.08 - Present*, Ph.D. of Computer Science at University of Illinois Urbana Champaign.
 - *2023.08 - 2024.12*, Master of Engineering in Electrical and Computer Engineering at University of Illinois Urbana Champaign.
-- *2019.06 - 2023.06*, Bachelor of Engineering in Electronic information science and technology at Sun Yat-sen University.
+- *2019.08 - 2023.06*, Bachelor of Engineering in Electronic information science and technology at Sun Yat-sen University.
 
 # 💻 Internships
 - *2026.05 - 2026.08*, Applied Scientist Intern, Amazon Prime Video — agentic image generation.
