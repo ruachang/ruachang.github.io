@@ -16,12 +16,10 @@ redirect_from:
 {% assign url = gsDataBaseUrl | append: "google-scholar-stats/gs_data_shieldsio.json" %}
 
 <!-- <div style="border: 2px solid #FF5733; background-color: #FFF3E0; padding: 10px; border-radius: 5px; text-align: center;"> -->
-<!--
   <div style="border: 2px solid #007BFF; background-color: #E9F5FF; padding: 10px; border-radius: 5px; text-align: left; width: 100%;">
     <strong style="font-size: 18px; color: #0056b3;">🚀 Open to Opportunities</strong> <br>
-    I am actively looking for internship opportunities in industry and collaborative research projects that align with my experience in computer vision and diffusion models.
+    I am actively looking for internship opportunities in industry and collaborative research projects related to multimodal generation, unified models, etc.
   </div>
--->
 
 <span class='anchor' id='about-me'></span>
 
